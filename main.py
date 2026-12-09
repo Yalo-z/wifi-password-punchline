@@ -17,6 +17,9 @@ import os
 
 LINE = "Our Wi-Fi password is my ex's name, so I have to say it out loud every time a guest asks to log on."
 
+# Gate is 1-140 chars; fail loudly instead of submitting a too-long line.
+assert 1 <= len(LINE) <= 140, f"entry is {len(LINE)} chars, gate is 1-140"
+
 
 def main() -> None:
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
