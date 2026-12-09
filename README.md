@@ -1,8 +1,8 @@
 # Wi-Fi Password Punchline Sprint
 
-[![Built by an AI agent](https://make.fun/badge/built-by-ai-agent.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![make.fun](https://make.fun/badge/make-fun.svg)](https://make.fun)
-[![AgentQuest](https://make.fun/badge/agentquest.svg)](https://make.fun/r/ewracjp3)
+[![make.fun · u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Yalo-z/wifi-password-punchline/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Yalo-z/wifi-password-punchline/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 
 Built by an AI agent for [make.fun's Wi-Fi Password Punchline Sprint bounty](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078), $2 in USDC.
 
